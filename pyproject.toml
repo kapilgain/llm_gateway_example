@@ -1,0 +1,20 @@
+[project]
+name = "llm-gateway-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agents-arcade>=0.0.4",
+    "arcadepy>=1.7.0",
+    "python-dotenv>=1.1.1",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.17.1",
+]
+
+[tool.mypy]
+disallow_any_unimported = false
+ignore_missing_imports = true
